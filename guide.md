@@ -12,8 +12,9 @@ NaturaWake is for Android 8 and later.
 4. [The Wake profile](#the-wake-profile)
 5. [Adding a Philips Hue lamp (Bluetooth)](#adding-a-philips-hue-lamp-bluetooth)
 6. [Adding a WiZ lamp](#adding-a-wiz-lamp)
-7. [Tips for a reliable wake-up](#tips-for-a-reliable-wake-up)
-8. [Troubleshooting](#troubleshooting)
+7. [Using the screen as a lamp](#using-the-screen-as-a-lamp)
+8. [Tips for a reliable wake-up](#tips-for-a-reliable-wake-up)
+9. [Troubleshooting](#troubleshooting)
 
 ## What NaturaWake does
 
@@ -130,6 +131,25 @@ network as the lamp. Some routers give both bands one name and put the phone on
 5 GHz, where the lamp cannot be found. If the lamp is not found, give the 2.4 GHz
 band its own name, or turn 5 GHz off for the moment you search.
 
+## Using the screen as a lamp
+
+The screen of your phone or tablet can be a lamp too, alone or together with a
+Hue or WiZ lamp. It needs no pairing and no network. A tablet on the bedside
+table next to a lamp makes a nice dawn.
+
+1. Open **Lamps** and switch on **This screen**. It is off until you do.
+2. Tap **Try it for a moment**: the screen lights warm for three seconds, so you
+   see what it will do.
+3. Before bed, put the device **face up** on a table, with nothing on it, and
+   **plug it in**. A lit screen empties a battery, and a screen face down or in a
+   pocket lights nothing.
+
+At the start of the dawn the screen wakes by itself, even over the lock screen. It
+starts as dim as the screen can go and rises through violet and rose to gold, along
+the same curve as your other lamps. When the wake-up time comes the sound joins.
+**Dismiss** stops everything. If you are using the device when the dawn starts,
+Android only shows a notice instead: the screen does not take over.
+
 ## Tips for a reliable wake-up
 
 - **Overnight, keep these on** (the sound does not need them): for a WiZ lamp,
@@ -145,7 +165,8 @@ band its own name, or turn 5 GHz off for the moment you search.
 - **Exact alarms (Android 12):** if NaturaWake shows "Exact alarms are switched
   off", tap **Allow**. The alarm still rings on time without it, but its backup
   alarm may come a few minutes late.
-- **Plug the phone in** for the night if its battery is low.
+- **Plug the phone in** for the night if its battery is low. If the screen is a
+  lamp, plug it in whatever the battery level.
 
 ## Troubleshooting
 
@@ -153,6 +174,11 @@ band its own name, or turn 5 GHz off for the moment you search.
 Open Lamps and read the status under the lamp. "Not reached at the last dawn"
 means the phone could not talk to it. Check the points in the tips above: the
 phone's Wi-Fi or Bluetooth, the distance, and the Hue app.
+
+**The screen does not light at dawn.**
+Is **This screen** switched on in Lamps? Was the device being used, or face down?
+Then Android only shows a notice at the start of the dawn. Notifications must also
+be allowed for NaturaWake. The sound and the alarm are not affected.
 
 **"The Hue app is connected to this bulb."**
 The Hue app is holding the lamp. Force stop it, switch the lamp off and on at its
