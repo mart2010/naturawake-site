@@ -4,7 +4,7 @@ title: NaturaWake privacy policy
 
 # NaturaWake privacy policy
 
-Last updated: 7 December 2026
+Last updated: 10 December 2026
 
 NaturaWake is made by klm2o (klm2o.ch). It is an alarm clock for Android that wakes you with a dawn of light from
 your smart lamps and recorded nature sounds. This page explains what the app does
@@ -27,9 +27,8 @@ To work, the app keeps these on your phone only:
   Google Play).
 
 This stays on the phone. The developer cannot see it. Removing the app removes
-it. Like most Android apps, NaturaWake's data may be included in Android's own
-backup to your Google account if you have that backup turned on; that backup is
-managed by Google and Android, not by NaturaWake.
+it. NaturaWake switches Android's backup off for its data: nothing is saved to
+your Google account or copied to a new phone, so a new install starts clean.
 
 ## Permissions and why
 
