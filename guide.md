@@ -180,6 +180,11 @@ Is **This screen** switched on in Lamps? Was the device being used, or face down
 Then Android only shows a notice at the start of the dawn. Notifications must also
 be allowed for NaturaWake. The sound and the alarm are not affected.
 
+**The dawn or the alarm only shows as a notification, the screen does not open by itself.**
+Android 14 and later can refuse full-screen notifications. NaturaWake shows a notice on
+the Alarms screen when that is the case: tap **Allow**, then switch on full-screen
+notifications for NaturaWake. The alarm rings either way.
+
 **"The Hue app is connected to this bulb."**
 The Hue app is holding the lamp. Force stop it, switch the lamp off and on at its
 switch, and try again. If it still does not connect, switch the phone's Bluetooth
