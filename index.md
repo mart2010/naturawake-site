@@ -26,6 +26,8 @@ smoothly, so you surface from sleep instead of being jolted out of it.
 **Both together.** Light and sound rise on the same curve, so the room slowly
 brightens and fills with life.
 
+![A quiet bedroom at the start of the dawn: a lamp and a tablet glow softly on the bedside tables while two people sleep, and a dark winter morning shows at the window]({{ '/assets/bedroom-dawn.jpg' | relative_url }})
+
 ## What it does
 
 - Works with the lamps you already own: Philips Hue (over Bluetooth, no bridge
